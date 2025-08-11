@@ -1,0 +1,16 @@
+[project]
+name = "conditional-string-manipulation"
+version = "1.0.0"
+license = { file = "LICENSE.txt" }
+descripion = "Nodes for doing some regex-conditional operations on strings"
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/siggnal460/conditional-string-manipulation"
+requires-python = ">=3.0"
+
+[tool.comfy]
+PublisherId = "siggnal460"
+DisplayName = "Conditional String Manipulation"
